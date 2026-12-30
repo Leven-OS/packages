@@ -7,15 +7,15 @@ Suite: stable
 Codename: stable
 Architectures: amd64
 Components: main
-Date: Tue, 29 Dec 2026 13:03:03 +0000
-Valid-Until: Sat, 27 Feb 2027 13:03:03 +0000
+Date: Wed, 30 Dec 2026 02:44:46 +0000
+Valid-Until: Sun, 28 Feb 2027 02:44:46 +0000
 SHA256:
- f18ee165b94756ca0902922d1c855dd431d4972518307c2005dafbb8f68add44 64085 main/binary-amd64/Packages
- 184790d4d98011e2d75f4a483b6c8c66954e67e96e54438120e4d3c5c13a188c 9736 main/binary-amd64/Packages.gz
+ b7c4f759c993412f630eb40ee744b0f791365be6b29d7cc77dc5df80e33c5ae3 85209 main/binary-amd64/Packages
+ e068640dda5032922da910f48f704108c9691eeac33f75f8f886af2ce34203ae 12070 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQqX7dOKX3QCE5L6qrtdKOXud2bXQUCazOvhwAKCRDtdKOXud2b
-XUbFAP9WsepULk/LWRxRwPMc1i8h7gwUuxMLJA7tRK0xMnqW6QEA9l2E0bKeqlcd
-PIKxAQzHUW7ylIh5iAPmQU5vOW3NqQw=
-=q9P8
+iHUEARYKAB0WIQQqX7dOKX3QCE5L6qrtdKOXud2bXQUCazRwHgAKCRDtdKOXud2b
+XYijAQDfhGCr5Y5GjT/BK3eT6rx4CD9kLnMtKprSR6LCWWFYsQD/W8y+x6zGVfEz
+67/sbp5zleLyr3FDjgNTezzUHZS9JwQ=
+=5Uyp
 -----END PGP SIGNATURE-----
