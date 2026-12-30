@@ -65,6 +65,22 @@ Priority: optional
 Description: Calculator
  Calculations, formulas and unit conversions.
 
+Package: leven-calculator
+Version: 26.12.9
+Architecture: amd64
+Maintainer: Leven OS contributors <authors@example.invalid>
+Installed-Size: 7504
+Depends: libc6 (>= 2.43), libgcc-s1 (>= 4.2), libkf6holidays6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.1.2), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 14), qt6-base-private-abi (= 6.10.2), qt6-declarative-private-abi (= 6.10.2), leven-design (>= 26.12), qml6-module-qtquick, qml6-module-qtqml, qml6-module-qtcore, qml6-module-qtquick-dialogs, qml6-module-qtquick-effects, qml6-module-qtquick-shapes, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qtquick-controls
+Filename: pool/leven-calculator_26.12.9_amd64.deb
+Size: 2577980
+MD5sum: 9b9cef7c659d62d8c4efd9920691dec1
+SHA1: a1313cde1e7fae5a0e8a44ec7d44379f8e386e1a
+SHA256: 00fc7637236988004f1b6a8472457d9f2d0d5ec6e1317e1c98f72307a4b1dd1f
+Section: x11
+Priority: optional
+Description: Calculator
+ Calculations, formulas and unit conversions.
+
 Package: leven-calendar
 Source: leven
 Version: 26.12.0
@@ -132,6 +148,22 @@ Priority: optional
 Description: Calendar
  Events, birthdays and reminders.
 
+Package: leven-calendar
+Version: 26.12.9
+Architecture: amd64
+Maintainer: Leven OS contributors <authors@example.invalid>
+Installed-Size: 6827
+Depends: libc6 (>= 2.43), libkf6calendarcore6 (>= 6.0.0), libkf6holidays6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.7.2), libqt6network6 (>= 6.7.2), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 12), qt6-base-private-abi (= 6.10.2), qt6-declarative-private-abi (= 6.10.2), leven-design (>= 26.12), qml6-module-qtquick, qml6-module-qtqml, qml6-module-qtcore, qml6-module-qtquick-dialogs, qml6-module-qtquick-effects, qml6-module-qtquick-shapes, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qtquick-controls
+Filename: pool/leven-calendar_26.12.9_amd64.deb
+Size: 2266606
+MD5sum: 0bebe0ac7a9432945c8ff347431b4c64
+SHA1: 396e90eaae129ddc8980c1017a384b2efe935884
+SHA256: 3fb3809e0394727080fd5f97544f2b6dc10d3901f21aafae73dc154b4feca47f
+Section: x11
+Priority: optional
+Description: Calendar
+ Events, birthdays and reminders.
+
 Package: leven-clock
 Source: leven
 Version: 26.12.0
@@ -194,6 +226,22 @@ Size: 1969436
 MD5sum: 1ce8053dad6179f8a6ec86690d85f57a
 SHA1: cae258e88f0b68d1c839312eb520c92377d5ac77
 SHA256: 7d712a2047f52482d06cbadca7452c8caf2222b57592bcc482d3519254804287
+Section: x11
+Priority: optional
+Description: Clock
+ Alarms, countdown and stopwatch.
+
+Package: leven-clock
+Version: 26.12.9
+Architecture: amd64
+Maintainer: Leven OS contributors <authors@example.invalid>
+Installed-Size: 5737
+Depends: libc6 (>= 2.43), libkf6holidays6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.1.2), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 12), qt6-base-private-abi (= 6.10.2), qt6-declarative-private-abi (= 6.10.2), leven-design (>= 26.12), qml6-module-qtquick, qml6-module-qtqml, qml6-module-qtcore, qml6-module-qtquick-dialogs, qml6-module-qtquick-effects, qml6-module-qtquick-shapes, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qtquick-controls
+Filename: pool/leven-clock_26.12.9_amd64.deb
+Size: 1969794
+MD5sum: 7e15b3d551807f2bea8f84472e9930b5
+SHA1: acc3d7515910a22ad2775bd95dcbbc25d3cc9dbb
+SHA256: 3ba71a2784af9cf20c0014a443c1457e732dd741fe7a395443e0b2097e077f99
 Section: x11
 Priority: optional
 Description: Clock
@@ -278,6 +326,25 @@ Description: Fonts and icons of the desktop
  Shared by the desktop, login screen and apps. Includes the WhiteSur
  icon set.
 
+Package: leven-design
+Version: 26.12.9
+Architecture: all
+Maintainer: Leven OS contributors <authors@example.invalid>
+Installed-Size: 82287
+Depends: papirus-icon-theme, kf6-breeze-icon-theme, hicolor-icon-theme, fonts-noto-core, fonts-noto-color-emoji
+Suggests: leven-icons-following
+Filename: pool/leven-design_26.12.9_all.deb
+Size: 7406792
+MD5sum: dc9d9d9464bb41b450d164d0f3af53e8
+SHA1: 2573115d8cba58e28c5f0b03d7fe650c07ed2d40
+SHA256: 212dbfcba8b986cad4cb26a2f5f24418c8bbeba604f2d1fcb9e3931df54cd085
+Section: x11
+Priority: optional
+Multi-Arch: foreign
+Description: Fonts and icons of the desktop
+ Shared by the desktop, login screen and apps. Includes the WhiteSur
+ icon set.
+
 Package: leven-desktop
 Source: leven
 Version: 26.12.0
@@ -353,6 +420,24 @@ Description: Desktop environment: panel, menu, desktop, windows, lock screen and
  Desktop environment on top of KWin and Plasma services. On the login screen it
  sits beside regular Plasma and changes nothing in it.
 
+Package: leven-desktop
+Version: 26.12.9
+Architecture: amd64
+Maintainer: Leven OS contributors <authors@example.invalid>
+Installed-Size: 61680
+Depends: kio6, libc6 (>= 2.43), libgcc-s1 (>= 4.2), libicu78 (>= 78.1-1~), libkdecorations3-6 (>= 4:6.4.90), libkf6calendarcore6 (>= 6.0.0), libkf6configcore6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6globalaccel6 (>= 6.0.0), libkf6guiaddons6 (>= 6.0.0), libkf6holidays6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6i18nlocaledata6 (>= 6.0.0), libkf6kiocore6 (>= 6.0.0), libkf6kiogui6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6windowsystem6 (>= 6.19.0), liblayershellqtinterface6 (>= 6.6.0), libpolkit-qt6-1-1 (>= 0.200.0), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.9.1), libqt6network6 (>= 6.7.2), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.6.0), libqt6widgets6 (>= 6.2.0), libstdc++6 (>= 14), libwayland-client0 (>= 1.20.0), qt6-base-private-abi (= 6.10.2), qt6-declarative-private-abi (= 6.10.2), leven-design (>= 26.12), qml6-module-qtquick, qml6-module-qtqml, qml6-module-qtcore, qml6-module-qtquick-dialogs, qml6-module-qtquick-effects, qml6-module-qtquick-shapes, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qtquick-controls, plasma-workspace, plasma-desktop, xdg-user-dirs, xdg-utils, at-spi2-core, kwin-wayland, plasma-integration, plasma-pa, powerdevil, kglobalacceld, kwallet6, libkscreenlocker6, polkit-kde-agent-1, xdg-desktop-portal-kde, qml6-module-org-kde-kirigami, qml6-module-org-kde-pipewire, baloo6, pipewire, pipewire-pulse, pipewire-bin, wireplumber, network-manager, pkexec, dconf-cli, udisks2, upower, locales, xkb-data, pci.ids, plasma-desktop-data, gvfs-backends, gvfs-fuse, libglib2.0-bin, iproute2, libkf6kcmutils-bin, fprintd, libpam-fprintd, bolt, maliit-keyboard, samba, krdp
+Recommends: leven-greeter, orca, bluez, cups, firewalld, power-profiles-daemon, leven-zerotier-one
+Filename: pool/leven-desktop_26.12.9_amd64.deb
+Size: 15974912
+MD5sum: 927f0e4bba8fcc355039e1b568b31df3
+SHA1: 0c76b15344528962fc236536ebd627d541e50be7
+SHA256: 0e8d8f4de1b34c5a422a08fa534fc27ea396d623d33d8b1596742ad9ea42f0ca
+Section: x11
+Priority: optional
+Description: Desktop environment: panel, menu, desktop, windows, lock screen and Settings
+ Desktop environment on top of KWin and Plasma services. On the login screen it
+ sits beside regular Plasma and changes nothing in it.
+
 Package: leven-editor
 Source: leven
 Version: 26.12.0
@@ -415,6 +500,22 @@ Size: 3459412
 MD5sum: 44156f8e039f061b3a1bb52f66f61407
 SHA1: c34d95396ef7d9c84e1563b72504f8314dfeb42b
 SHA256: 5d9bb5f8a4cff68954b207a1b2363e19fd5f6e4dbc7d95972aa012264d5193c7
+Section: x11
+Priority: optional
+Description: Text editor
+ Writing and editing plain text.
+
+Package: leven-editor
+Version: 26.12.9
+Architecture: amd64
+Maintainer: Leven OS contributors <authors@example.invalid>
+Installed-Size: 10281
+Depends: libc6 (>= 2.43), libgcc-s1 (>= 4.2), libkf6holidays6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.7.2), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.7.2), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 14), qt6-base-private-abi (= 6.10.2), qt6-declarative-private-abi (= 6.10.2), leven-design (>= 26.12), qml6-module-qtquick, qml6-module-qtqml, qml6-module-qtcore, qml6-module-qtquick-dialogs, qml6-module-qtquick-effects, qml6-module-qtquick-shapes, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qtquick-controls
+Filename: pool/leven-editor_26.12.9_amd64.deb
+Size: 3459460
+MD5sum: c0e2b3e2dae5270bad731fa566f913c1
+SHA1: f730ebc102f9d65a4630a1a036457f9542449814
+SHA256: 68c3b35250d2b5b5a89e59490e56fff8801c7cf388c0cfe4ac3a9122c3000c9e
 Section: x11
 Priority: optional
 Description: Text editor
@@ -487,6 +588,22 @@ Priority: optional
 Description: File manager
  Browsing and organizing files, archives, trash and drives.
 
+Package: leven-files
+Version: 26.12.9
+Architecture: amd64
+Maintainer: Leven OS contributors <authors@example.invalid>
+Installed-Size: 9095
+Depends: libarchive13t64 (>= 3.4.0), libc6 (>= 2.43), libgcc-s1 (>= 4.2), libkf6coreaddons6 (>= 6.0.0), libkf6holidays6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6jobwidgets6 (>= 6.0.0), libkf6kiogui6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libpoppler-qt6-3t64 (>= 0.24.5), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.1.2), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 14), qt6-declarative-private-abi (= 6.10.2), leven-design (>= 26.12), qml6-module-qtquick, qml6-module-qtqml, qml6-module-qtcore, qml6-module-qtquick-dialogs, qml6-module-qtquick-effects, qml6-module-qtquick-shapes, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qtquick-controls, bubblewrap, udisks2
+Filename: pool/leven-files_26.12.9_amd64.deb
+Size: 3032718
+MD5sum: cdfb451cc7f55e608607d7745704d0ff
+SHA1: 18614eb8c820b1c5f66894226bb157ef5e3404f8
+SHA256: edcc1206020447d6036e3d5652a5f34857c927077fa40e7793f6b2f8eda4f1bf
+Section: x11
+Priority: optional
+Description: File manager
+ Browsing and organizing files, archives, trash and drives.
+
 Package: leven-greeter
 Source: leven
 Version: 26.12.0
@@ -553,6 +670,24 @@ Size: 2015600
 MD5sum: 3a1e47b965c354c99ad758636093323c
 SHA1: 775a3ef83b8a9214f8b2b91c1681c6ed1e29e7fc
 SHA256: ded9e19c5b6584bbdbac1fad1fc310f8045a40c6fa787f96d93ea5ebcd0cc4c5
+Section: x11
+Priority: optional
+Description: Login screen
+ Runs on top of greetd. Turned on in Settings; removing the package brings back
+ the original login.
+
+Package: leven-greeter
+Source: leven-desktop
+Version: 26.12.9
+Architecture: amd64
+Maintainer: Leven OS contributors <authors@example.invalid>
+Installed-Size: 5960
+Depends: libc6 (>= 2.43), libkf6configcore6 (>= 6.0.0), libkf6holidays6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.1.2), libqt6network6 (>= 6.1.2), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.7.2), libstdc++6 (>= 12), qt6-declarative-private-abi (= 6.10.2), leven-desktop (= 26.12.9), greetd, login, kwin-wayland, pkexec
+Filename: pool/leven-greeter_26.12.9_amd64.deb
+Size: 2015364
+MD5sum: 0e05235780e5dd8670cedea38d3ff96d
+SHA1: 0bb38933d6763e5c9b6271a65ccce5a0c40c03e4
+SHA256: c8606f79a2e8458b07a58c10a5ab4908e7ea0e2a3d6dbdd0c76aae122f07e7cd
 Section: x11
 Priority: optional
 Description: Login screen
@@ -631,6 +766,24 @@ Multi-Arch: foreign
 Description: More icon sets to choose from in Settings
  Fluent, Colloid and Tela.
 
+Package: leven-icons-following
+Source: leven-design
+Version: 26.12.9
+Architecture: all
+Maintainer: Leven OS contributors <authors@example.invalid>
+Installed-Size: 189368
+Depends: leven-design (= 26.12.9)
+Filename: pool/leven-icons-following_26.12.9_all.deb
+Size: 12128374
+MD5sum: 30d490dd84782952d05224f3697bd7f7
+SHA1: 5c2cbd69cef02d06102935254003079419be744c
+SHA256: b99ecfaa41af11ef1d6f9cedb04ee7788ccadd619d2670317661a0f163d661a6
+Section: x11
+Priority: optional
+Multi-Arch: foreign
+Description: More icon sets to choose from in Settings
+ Fluent, Colloid and Tela.
+
 Package: leven-installer
 Source: leven
 Version: 26.12.0
@@ -702,6 +855,23 @@ Description: System installation from a USB stick
  Belongs only to the live system, it is not installed on the computer. Has its
  own interface and drive handling, and does not touch other drives.
 
+Package: leven-installer
+Version: 26.12.9
+Architecture: amd64
+Maintainer: Leven OS contributors <authors@example.invalid>
+Installed-Size: 6522
+Depends: libc6 (>= 2.43), libgcc-s1 (>= 4.2), libicu78 (>= 78.1-1~), libkf6configcore6 (>= 6.0.0), libkf6holidays6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6i18nlocaledata6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.1.2), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 12), qt6-base-private-abi (= 6.10.2), qt6-declarative-private-abi (= 6.10.2), leven-design (>= 26.12), leven-updates (>= 26.12.9), qml6-module-qtquick, qml6-module-qtqml, qml6-module-qtcore, qml6-module-qtquick-effects, qml6-module-qtquick-shapes, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qtquick-controls, btrfs-progs, dosfstools, dracut, e2fsprogs, efibootmgr, fdisk, grub-common, parted, pkexec, kwin-wayland, libkf6config-bin
+Filename: pool/leven-installer_26.12.9_amd64.deb
+Size: 2280192
+MD5sum: 81beb63cafbf7b8b42a0717d2016c95a
+SHA1: d76917db1e9974222301b573639a14ec3a315fee
+SHA256: ff05c303d2fdb9b76be4c94adf8fde1fc8ae459ef822a5c42e604b6b3e90838f
+Section: x11
+Priority: optional
+Description: System installation from a USB stick
+ Belongs only to the live system, it is not installed on the computer. Has its
+ own interface and drive handling, and does not touch other drives.
+
 Package: leven-keyring
 Source: leven
 Version: 26.12.0
@@ -761,6 +931,22 @@ Size: 2034
 MD5sum: 2dcc761decbd6d81481e0af6a66f1bbf
 SHA1: 9b2cb247dc6ef760706c57e09574374651afb832
 SHA256: 507054234f1080a30d1daf4a848540256ccfdfa24b8be26e1acc28a6e63c1032
+Section: x11
+Priority: optional
+Description: Key and address of the Leven repository
+ Where the computer gets new Leven packages and how it checks them.
+
+Package: leven-keyring
+Source: leven-os
+Version: 26.12.9
+Architecture: all
+Maintainer: Leven OS contributors <authors@example.invalid>
+Installed-Size: 17
+Filename: pool/leven-keyring_26.12.9_all.deb
+Size: 2078
+MD5sum: b494cd151cf8d336474ef668fdb28b7e
+SHA1: 6a8f92666451583c46e030ca31c4004c7060725f
+SHA256: 69ddffc8099b39ab649453b5bc6f1adf2c252f1ef6e8c28593136372f3c0b876
 Section: x11
 Priority: optional
 Description: Key and address of the Leven repository
@@ -833,6 +1019,22 @@ Priority: optional
 Description: PDF viewer
  Reading and searching PDF documents.
 
+Package: leven-pdf
+Version: 26.12.9
+Architecture: amd64
+Maintainer: Leven OS contributors <authors@example.invalid>
+Installed-Size: 7726
+Depends: libc6 (>= 2.43), libgcc-s1 (>= 4.2), libkf6holidays6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libpoppler-qt6-3t64 (>= 0.81.0), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.1.2), libqt6printsupport6 (>= 6.1.2), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 14), qt6-base-private-abi (= 6.10.2), qt6-declarative-private-abi (= 6.10.2), leven-design (>= 26.12), qml6-module-qtquick, qml6-module-qtqml, qml6-module-qtcore, qml6-module-qtquick-dialogs, qml6-module-qtquick-effects, qml6-module-qtquick-shapes, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qtquick-controls
+Filename: pool/leven-pdf_26.12.9_amd64.deb
+Size: 2661122
+MD5sum: 3c01bd2ba6072394ea69af457fbe0582
+SHA1: d7d99f47e1e730fcfe4c165b3a98cadff1a79312
+SHA256: 07e33989300c29ec967e57aeaf986f420cb2b20b2112eb591aa152deab867877
+Section: x11
+Priority: optional
+Description: PDF viewer
+ Reading and searching PDF documents.
+
 Package: leven-photos
 Source: leven
 Version: 26.12.0
@@ -895,6 +1097,22 @@ Size: 4239842
 MD5sum: 37d6fb50408f1158e6104d24a5c7242c
 SHA1: fe2a2ac888b580d8d422cd12aab5f0c3cd874628
 SHA256: 325ff2934d765e4df395c899fb554f1f5c88c7ffb359e3f14200888e8229bcee
+Section: x11
+Priority: optional
+Description: Photo viewer
+ Viewing, sorting and small edits of pictures.
+
+Package: leven-photos
+Version: 26.12.9
+Architecture: amd64
+Maintainer: Leven OS contributors <authors@example.invalid>
+Installed-Size: 12828
+Depends: kio6, libc6 (>= 2.43), libgcc-s1 (>= 4.2), libkf6coreaddons6 (>= 6.0.0), libkf6holidays6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6kiocore6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.8.2), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 14), qt6-base-private-abi (= 6.10.2), qt6-declarative-private-abi (= 6.10.2), leven-design (>= 26.12), qml6-module-qtquick, qml6-module-qtqml, qml6-module-qtcore, qml6-module-qtquick-dialogs, qml6-module-qtquick-effects, qml6-module-qtquick-shapes, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qtquick-controls
+Filename: pool/leven-photos_26.12.9_amd64.deb
+Size: 4241698
+MD5sum: cc3852c15963a024eab10819324e5ccf
+SHA1: a404829ad4cfdfbac39f73dc5ca4a8800b7af569
+SHA256: 284a4c3d6106ff6edd0c569e37ff8228abc141433cc1cd97eb1639c960da75a6
 Section: x11
 Priority: optional
 Description: Photo viewer
@@ -967,6 +1185,22 @@ Priority: optional
 Description: Video and music player
  Built on the mpv library.
 
+Package: leven-player
+Version: 26.12.9
+Architecture: amd64
+Maintainer: Leven OS contributors <authors@example.invalid>
+Installed-Size: 9886
+Depends: libc6 (>= 2.43), libgcc-s1 (>= 4.2), libkf6holidays6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libmpv2 (>= 0.29), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.2.0), libqt6opengl6 (>= 6.1.2), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 14), qt6-base-private-abi (= 6.10.2), qt6-declarative-private-abi (= 6.10.2), leven-design (>= 26.12), qml6-module-qtquick, qml6-module-qtqml, qml6-module-qtcore, qml6-module-qtquick-dialogs, qml6-module-qtquick-effects, qml6-module-qtquick-shapes, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qtquick-controls
+Filename: pool/leven-player_26.12.9_amd64.deb
+Size: 3064178
+MD5sum: 2fc0e1add9b241e3c9555ba00e126f21
+SHA1: 286bb6b4f23384adf87f4f81f2937c2649071f10
+SHA256: b93d699634d8107207baa9cfe7eecb3e52f9a29007c941aa5c70a184b366cf85
+Section: x11
+Priority: optional
+Description: Video and music player
+ Built on the mpv library.
+
 Package: leven-screenshot
 Source: leven
 Version: 26.12.0
@@ -1029,6 +1263,22 @@ Size: 3713922
 MD5sum: 4f93e18cde7124cc8915e9a0367583c6
 SHA1: 730c1155b999ca5382110c56a78930e1032f6470
 SHA256: adf7ec0d7c455d76f60e95cafbee55a4bc9cf2ef276b198960f217970f0c5968
+Section: x11
+Priority: optional
+Description: Screenshot tool
+ Captures the screen and lets you draw on the screenshot.
+
+Package: leven-screenshot
+Version: 26.12.9
+Architecture: amd64
+Maintainer: Leven OS contributors <authors@example.invalid>
+Installed-Size: 10897
+Depends: libc6 (>= 2.43), libgcc-s1 (>= 4.2), libkf6guiaddons6 (>= 6.0.0), libkf6holidays6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), liblayershellqtinterface6 (>= 6.6.0), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.2.0), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 14), qt6-base-private-abi (= 6.10.2), qt6-declarative-private-abi (= 6.10.2), leven-design (>= 26.12), qml6-module-qtquick, qml6-module-qtqml, qml6-module-qtcore, qml6-module-qtquick-dialogs, qml6-module-qtquick-effects, qml6-module-qtquick-shapes, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qtquick-controls
+Filename: pool/leven-screenshot_26.12.9_amd64.deb
+Size: 3713708
+MD5sum: b8048788c10ac18d7844ba16a9063111
+SHA1: 1429d96d4ee7cce50d2e51671c4fea51be637aa5
+SHA256: a4669a52180cb07209cb93a5e4ffb2667ec92e415ccc9b58b9fad65b07f4cf6a
 Section: x11
 Priority: optional
 Description: Screenshot tool
@@ -1099,6 +1349,23 @@ Size: 3751590
 MD5sum: b5ce515d4c91fb0b94f379b894510b55
 SHA1: 85633d80ca127c27d5130586cd62d08cdd6ba228
 SHA256: 4f6a90e64ccb90bc6e13f9f1d1bcdd8f8a28cb56854378f56c59cbb22514da68
+Section: x11
+Priority: optional
+Description: Store with apps from Flathub
+ Search, installation and automatic app updates, the leven-apps command
+ and opening of downloaded installers.
+
+Package: leven-store
+Version: 26.12.9
+Architecture: amd64
+Maintainer: Leven OS contributors <authors@example.invalid>
+Installed-Size: 20494
+Depends: libc6 (>= 2.43), libflatpak0 (>= 1.15.6), libgcc-s1 (>= 4.2), libglib2.0-0t64 (>= 2.32.0), libkf6configcore6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6holidays6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6jobwidgets6 (>= 6.0.0), libkf6kiogui6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), liblayershellqtinterface6 (>= 6.1.0), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.1.2), libqt6network6 (>= 6.7.2), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 12), qt6-base-private-abi (= 6.10.2), qt6-declarative-private-abi (= 6.10.2), leven-design (>= 26.12), qml6-module-qtquick, qml6-module-qtqml, qml6-module-qtcore, qml6-module-qtquick-dialogs, qml6-module-qtquick-effects, qml6-module-qtquick-shapes, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qtquick-controls, flatpak, bubblewrap, squashfs-tools, dbus-user-session, xdg-desktop-portal, libfuse2t64, pkexec
+Filename: pool/leven-store_26.12.9_amd64.deb
+Size: 3742988
+MD5sum: 166463c14dd19d45b378ed7eac56359e
+SHA1: b82c58b940bcabc3bf9e8efe98f204385b1a75cb
+SHA256: 2c10ff305dcbb82d397e0ef1975ca24d208479886cb2d4566fd35bddb2bd6b48
 Section: x11
 Priority: optional
 Description: Store with apps from Flathub
@@ -1181,6 +1448,25 @@ Description: The whole desktop including apps
  Empty package that installs everything else. Individual apps
  can be removed afterwards.
 
+Package: leven-system
+Source: leven-os
+Version: 26.12.9
+Architecture: all
+Maintainer: Leven OS contributors <authors@example.invalid>
+Installed-Size: 8
+Depends: leven-desktop (>= 26.12.9), leven-greeter (>= 26.12.9), leven-store (>= 26.12.9), leven-updates (= 26.12.9), leven-keyring (= 26.12.9)
+Recommends: leven-files, leven-player, leven-pdf, leven-photos, leven-editor, leven-calculator, leven-tasks, leven-screenshot, leven-clock, leven-calendar, konsole
+Filename: pool/leven-system_26.12.9_all.deb
+Size: 1478
+MD5sum: 17bbae4774d940c12587280afa61ef1e
+SHA1: 83e4fa0d23634e4c926cc690450310f4dbbc83bc
+SHA256: 38a1fdc0adfc13821ceaab71bb17dc2ffba8f51648ef6574fb8ee737cc4da21e
+Section: metapackages
+Priority: optional
+Description: The whole desktop including apps
+ Empty package that installs everything else. Individual apps
+ can be removed afterwards.
+
 Package: leven-tasks
 Source: leven
 Version: 26.12.0
@@ -1243,6 +1529,22 @@ Size: 2770830
 MD5sum: c5f2a0ce7a2a25c440fc26768e80eeb0
 SHA1: e604db9857a433ab23047ba8f4e2530c0fc27122
 SHA256: 9cfb99586f57a77224cc78b6f4f04f8a6066e8bc2d4155be661f54f156207a83
+Section: x11
+Priority: optional
+Description: Task manager
+ Shows what slows the computer down and lets you close it.
+
+Package: leven-tasks
+Version: 26.12.9
+Architecture: amd64
+Maintainer: Leven OS contributors <authors@example.invalid>
+Installed-Size: 8070
+Depends: libc6 (>= 2.43), libgcc-s1 (>= 4.2), libkf6holidays6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.1.2), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 14), qt6-base-private-abi (= 6.10.2), qt6-declarative-private-abi (= 6.10.2), leven-design (>= 26.12), qml6-module-qtquick, qml6-module-qtqml, qml6-module-qtcore, qml6-module-qtquick-dialogs, qml6-module-qtquick-effects, qml6-module-qtquick-shapes, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qtquick-controls
+Filename: pool/leven-tasks_26.12.9_amd64.deb
+Size: 2770840
+MD5sum: 8299cd13a376b5ea1ce01b37615938ae
+SHA1: 8c6d391a376ac61d8799da2946d04eadeba6ffbe
+SHA256: 96d86210b2b4ef0bafd5228fa5a290f9026e72e47ba6293a329a5a0741d60996
 Section: x11
 Priority: optional
 Description: Task manager
@@ -1314,6 +1616,24 @@ Size: 52110
 MD5sum: 220241931342c7d692dbf357e170ddc8
 SHA1: c6a06d65c36c56ff594e2b6624987073cceddf7d
 SHA256: 1a4b4c70085e8708c28fc6dc72102146e85b11affa85068b368784ed231d459e
+Section: x11
+Priority: optional
+Description: System updates at boot and rollback
+ Installs the new version into a copy of the system. If it fails to start, the
+ computer returns to the previous one by itself.
+
+Package: leven-updates
+Source: leven-os
+Version: 26.12.9
+Architecture: all
+Maintainer: Leven OS contributors <authors@example.invalid>
+Installed-Size: 131
+Depends: apt, btrfs-progs, dracut, fdisk, grub-common, plymouth, plymouth-label, python3-minimal, systemd
+Filename: pool/leven-updates_26.12.9_all.deb
+Size: 52146
+MD5sum: 99ff54232ee8fc66f17313e78e9ae6da
+SHA1: 60d7d6a211af8531104c29114969eb9873767dac
+SHA256: af2e105753ebe2c7cf726dad9d97c486cdd5d2078455dc67f60289ba89c2dc0e
 Section: x11
 Priority: optional
 Description: System updates at boot and rollback
